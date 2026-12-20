@@ -1,0 +1,53 @@
+{
+  "train_rows": 5840,
+  "year_min": 1983,
+  "year_max": 2020,
+  "price_bins": [
+    {
+      "interval": "0\u2013250",
+      "count": 1452
+    },
+    {
+      "interval": "250\u2013500",
+      "count": 2022
+    },
+    {
+      "interval": "500\u2013750",
+      "count": 1373
+    },
+    {
+      "interval": "750\u20131000",
+      "count": 541
+    },
+    {
+      "interval": "1000\u20131250",
+      "count": 167
+    },
+    {
+      "interval": "1250\u20131500",
+      "count": 67
+    },
+    {
+      "interval": "1500\u20131750",
+      "count": 68
+    },
+    {
+      "interval": "1750\u20132000",
+      "count": 44
+    },
+    {
+      "interval": "2000+",
+      "count": 106
+    }
+  ],
+  "transmission_prices": [
+    {
+      "transmission": "Automatic",
+      "median": 850000.0
+    },
+    {
+      "transmission": "Manual",
+      "median": 386500.0
+    }
+  ]
+}
